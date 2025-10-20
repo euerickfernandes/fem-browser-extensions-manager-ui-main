@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+
+  <link rel="stylesheet" href="./assets/css/reset.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <header class="header">
+    <img 
+      alt="Extensions Logo"
+      class="logo" 
+      src="./assets/images/logo.svg" 
+    >
+
+    <button class="toggle-theme-button"></button>
+  </header>
+
+  <h1>Extensions List</h1>
+
+  <nav class="navigation">
+    <a href="#">All</a>
+    <a href="#">Active</a>
+    <a href="#">Inactive</a>
+  </nav>
+
+  <ul class="extensions-list">
+    <div>
+      <div>
+        <img src="./assets/images/logo-dom-snapshot.svg" alt="Logo">
+
+        <div>
+          <h2>DevLens</h2>
+
+          <p>Quickly inspect page layouts and visualize element boundaries</p>
+        </div>
+
+        <div>
+          <button>Remove</button>
+        
+          <input type="checkbox" id="active-toggle">
+        </div>
+      </div>
+    </div>
+  </ul>
+</body>
+</html>
