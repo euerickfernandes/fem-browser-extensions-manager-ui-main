@@ -30,24 +30,36 @@
     <a href="#">Inactive</a>
   </nav>
 
-  <ul class="extensions-list">
-    <div>
-      <div>
-        <img src="./assets/images/logo-dom-snapshot.svg" alt="Logo">
+  <ul class="extensions-list" data-extensions-list>
+    <!-- <li>
+      <div class="item-top">
+        <img 
+          alt="Logo"
+          class="logo" 
+          src="./assets/images/logo-dom-snapshot.svg" 
+        >
 
-        <div>
-          <h2>DevLens</h2>
+        <div class="item-name-description">
+          <h2 class="name">DevLens</h2>
 
-          <p>Quickly inspect page layouts and visualize element boundaries</p>
-        </div>
-
-        <div>
-          <button>Remove</button>
-        
-          <input type="checkbox" id="active-toggle">
+          <p class="description">Quickly inspect page layouts and visualize element boundaries</p>
         </div>
       </div>
-    </div>
+
+      <div class="item-bottom">
+        <button class="remove-button">Remove</button>
+      
+        <input 
+          id="active-toggle"
+          class="active-toggle-input"
+          type="checkbox" 
+        >
+
+        <label class="active-toggle-input-label" for="active-toggle"></label>
+      </div>
+    </li> -->
   </ul>
+
+  <script src="script.js"></script>
 </body>
 </html>
